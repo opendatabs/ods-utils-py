@@ -11,15 +11,16 @@ with open("README.md", "r") as f:
 
 setup(
     name="ods_utils_py",
-    version="0.2.6",
+    version="0.2.7",
     packages=find_packages(where='src'),
     package_dir={'': 'src'},
-    description="A python wrapper library for the ODS Automation API",
+    description="DEPRECATED: no longer supported. Use huwise-utils-py instead.",
     author="Renato FARRUGGIO",
     author_email="renato.farruggio@bs.ch",
     install_requires=requirements_list,
     license=license_text,
     classifiers=[
+        "Development Status :: 7 - Inactive",
         "Programming Language :: Python :: 3",
         "License :: OSI Approved :: MIT License",
         "Operating System :: OS Independent",

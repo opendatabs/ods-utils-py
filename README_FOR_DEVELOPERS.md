@@ -1,5 +1,7 @@
 # Developer Guide for `ods_utils_py`
 
+> **This package is no longer supported.** Use [huwise-utils-py](https://pypi.org/project/huwise-utils-py/) instead.
+
 This guide provides instructions on setting up the development environment, adding new functions, and contributing code to this repository.
 
 ## Table of Contents

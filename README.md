@@ -1,4 +1,7 @@
 # ods-utils-py
+
+> **This package is no longer supported.** Use [huwise-utils-py](https://pypi.org/project/huwise-utils-py/) instead. The replacement requires Python 3.12 or higher.
+
 With `ods-utils-py`, the Automation API from Opendatasoft can be accessed directly from Python. A valid API key is required ([Create an API key](#set-up-api-key)). [The source code is publicly available on GitHub](https://github.com/opendatabs/ods-utils-py).
 
 ## Installation

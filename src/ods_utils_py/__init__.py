@@ -1,3 +1,14 @@
+import logging
+import warnings
+
+_DEPRECATION_MESSAGE = (
+    "ods-utils-py is no longer supported. Use huwise-utils-py instead: "
+    "https://pypi.org/project/huwise-utils-py/"
+)
+
+logging.warning(_DEPRECATION_MESSAGE)
+warnings.warn(_DEPRECATION_MESSAGE, FutureWarning, stacklevel=2)
+
 from ._config import _check_all_environment_variables_are_set
 
 _check_all_environment_variables_are_set()
